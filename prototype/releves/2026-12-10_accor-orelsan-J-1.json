@@ -1,0 +1,7 @@
+{"date_heure_releve":"2026-12-10 12:39","methode":"Captures billetterie déposées par l'équipe, lues par Claude","releve_par":"Jessica (captures) / Claude (lecture)",
+"nouvelles_representations":[],
+"observations":[
+{"id_representation":"ACC-orelsan-20261211","statut_origine":"Seule la Fosse (48 €) en vente ; Catégorie Or, 1, 2 et Early Entrance « Épuisé » ; revente certifiée 2 billets 55,2 à 92 €","statut_commun":"Limité","source":"Captures billetterie Accor Arena (releves/captures_accor-orelsan-2026-12-11*.jpeg)","remarque":"Tous les sièges grisés sur le plan, seule la fosse (placement libre) reste en vente. Revente certifiée : 55,2 à 92 €.",
+ "estimation_plan_pct":85,"marge_plan_pts":15,
+ "categories":[{"categorie":"Categorie Or","prix_eur":80,"epuisee":"oui"},{"categorie":"Categorie 1","prix_eur":60,"epuisee":"oui"},{"categorie":"Early Entrance","prix_eur":58,"epuisee":"oui"},{"categorie":"Categorie 2","prix_eur":55,"epuisee":"oui"},{"categorie":"Fosse","prix_eur":48,"epuisee":"non"}]}
+]}

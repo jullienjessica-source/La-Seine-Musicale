@@ -1,0 +1,86 @@
+﻿id_spectacle;salle;espace;titre;artiste;libelle_origine;genre_principal;genre_secondaire;confiance;choisi_par;hommage;tarif_reserve;nb_representations;configuration_jauge;grille_initiale_prix_min;grille_initiale_prix_max
+PHI-29625;Philharmonie de Paris;Grande salle Pierre Boulez;Orchestre de Paris / Orchestre du Conservatoire de Paris / Klaus Mäkelä;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;68.0
+PHI-29627;Philharmonie de Paris;Grande salle Pierre Boulez;Orchestre de Paris / Orchestre du Conservatoire de Paris / Klaus Mäkelä;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;oui;1;;;
+PHI-29242;Philharmonie de Paris;Grande salle Pierre Boulez;Symphonie Alpestre;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;12.0;69.0
+PHI-29432;Philharmonie de Paris;Grande salle Pierre Boulez;Les drôles de petites bêtes;;Concert en famille (à partir de 3 ans);Famille, Jeune public;Musique classique;2 · Équivalent clair;Règle;non;non;1;;16.0;16.0
+PHI-29263;Philharmonie de Paris;Grande salle Pierre Boulez;Jordi Savall / Antonio Vivaldi;;Concert vocal;Musique classique;;3 · Choix de l'équipe;IA (Claude), à vérifier;non;non;1;;13.0;88.0
+PHI-29230;Philharmonie de Paris;Grande salle Pierre Boulez;Rotterdam Philharmonic Orchestra / Lahav Shani;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;113.0
+PHI-29248;Philharmonie de Paris;Grande salle Pierre Boulez;Orchestre de l’Opéra national de Paris / Thomas Adès;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;93.0
+PHI-29333;Philharmonie de Paris;Grande salle Pierre Boulez;Haendel / Mozart / Acis et Galatée;;Opéra en concert;Opéra et oratorio;Musique classique;2 · Équivalent clair;Règle;non;non;1;;13.0;88.0
+PHI-29626;Philharmonie de Paris;Grande salle Pierre Boulez;Orchestre de Paris / Alan Gilbert;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;2;;13.0;68.0
+PHI-29433;Philharmonie de Paris;Grande salle Pierre Boulez;Ça, c’est de la musique !;;Concert vocal;Musique classique;;3 · Choix de l'équipe;IA (Claude), à vérifier;non;non;1;;13.0;38.0
+PHI-29390;Philharmonie de Paris;Grande salle Pierre Boulez;Les Demoiselles de Rochefort;;Ciné-concert;Ciné-concert;Musique de films;1 · Libellé identique;Règle;non;non;3;;40.0;73.0
+PHI-29208;Philharmonie de Paris;Grande salle Pierre Boulez;Portrait d’orchestre;;Spectacle;Musique classique;Spectacle, Evènement;3 · Choix de l'équipe;Équipe (audit Philharmonie);non;non;2;;13.0;68.0
+PHI-29544;Philharmonie de Paris;Grande salle Pierre Boulez;Portrait d’orchestre;;Spectacle;Musique classique;Spectacle, Evènement;3 · Choix de l'équipe;Équipe (audit Philharmonie);non;oui;1;;;
+PHI-29489;Philharmonie de Paris;Grande salle Pierre Boulez;...explosante-fixe...;;Concert;Musique classique;;3 · Choix de l'équipe;Équipe (audit Philharmonie);non;non;1;;13.0;45.0
+PHI-29434;Philharmonie de Paris;Grande salle Pierre Boulez;Éternels;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;38.0
+PHI-29179;Philharmonie de Paris;Grande salle Pierre Boulez;Éclats John Adams (1);;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;73.0
+PHI-29180;Philharmonie de Paris;Grande salle Pierre Boulez;Éclats John Adams (2);;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;73.0
+PHI-29298;Philharmonie de Paris;Grande salle Pierre Boulez;Georges Bizet / Les Pêcheurs de perles;;Opéra en concert;Opéra et oratorio;Musique classique;2 · Équivalent clair;Règle;non;non;1;;13.0;93.0
+PHI-29174;Philharmonie de Paris;Grande salle Pierre Boulez;Khatia Buniatishvili;;Récital piano;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;93.0
+PHI-29674;Philharmonie de Paris;Grande salle Pierre Boulez;Chostakovitch 10;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;2;;13.0;68.0
+PHI-29196;Philharmonie de Paris;Grande salle Pierre Boulez;Chicago Symphony Orchestra / Klaus Mäkelä (1);;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;153.0
+PHI-29197;Philharmonie de Paris;Grande salle Pierre Boulez;Chicago Symphony Orchestra / Klaus Mäkelä (2);;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;153.0
+PHI-29392;Philharmonie de Paris;Grande salle Pierre Boulez;Chilly Gonzales / La Rumeur;;Concert;Pop, Rock;Rap, Hip-Hop, RnB;3 · Choix de l'équipe;Équipe (audit Philharmonie);non;non;1;;37.0;58.0
+PHI-29435;Philharmonie de Paris;Grande salle Pierre Boulez;L’âme romantique;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;38.0
+PHI-29376;Philharmonie de Paris;Grande salle Pierre Boulez;Johann Sebastian Bach / Messe en si;;Concert vocal;Opéra et oratorio;Musique classique;3 · Choix de l'équipe;Équipe (audit Philharmonie);non;non;1;;13.0;78.0
+PHI-29676;Philharmonie de Paris;Grande salle Pierre Boulez;Hommage à Herbert Blomstedt;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;2;;13.0;68.0
+PHI-30130;Philharmonie de Paris;Grande salle Pierre Boulez;Soundwalk Collective & Patti Smith;;Concert;Pop, Rock;;3 · Choix de l'équipe;Équipe (audit Philharmonie);non;non;1;;40.0;63.0
+PHI-30172;Philharmonie de Paris;Grande salle Pierre Boulez;Beaubourg mon amour, la nuit;;Concert;Electro, Techno;Spectacle, Evènement;3 · Choix de l'équipe;IA (Claude), à vérifier;non;non;1;;40;40
+PHI-29296;Philharmonie de Paris;Grande salle Pierre Boulez;Gautier Capuçon / Frank Braley;;Musique de chambre;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;73.0
+PHI-29383;Philharmonie de Paris;Grande salle Pierre Boulez;Lucas Debargue;;Récital piano;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;68.0
+PHI-29677;Philharmonie de Paris;Grande salle Pierre Boulez;Orchestre de Paris / Bar Avni;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;2;;13.0;58.0
+PHI-29234;Philharmonie de Paris;Grande salle Pierre Boulez;Éblouissant;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;48.0
+PHI-29212;Philharmonie de Paris;Grande salle Pierre Boulez;Münchner Philharmoniker / Lahav Shani;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;123.0
+PHI-29356;Philharmonie de Paris;Grande salle Pierre Boulez;Metropolis;;Ciné-concert;Ciné-concert;;1 · Libellé identique;Règle;non;non;1;;15.0;35.0
+PHI-29689;Philharmonie de Paris;Grande salle Pierre Boulez;Orchestre de Paris / James Gaffigan;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;2;;13.0;58.0
+PHI-29247;Philharmonie de Paris;Grande salle Pierre Boulez;Titan;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;12.0;69.0
+PHI-29394;Philharmonie de Paris;Grande salle Pierre Boulez;Avishai Cohen;;Concert;Jazz, Musiques du monde;;3 · Choix de l'équipe;Équipe (audit Philharmonie);non;non;1;;40.0;73.0
+PHI-29319;Philharmonie de Paris;Grande salle Pierre Boulez;Orchestre national du Capitole de Toulouse / Tarmo Peltokoski;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;58.0
+PHI-29236;Philharmonie de Paris;Grande salle Pierre Boulez;Atlantic;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;48.0
+PHI-29206;Philharmonie de Paris;Grande salle Pierre Boulez;Daniil Trifonov / Berliner Barock Solisten;;Concert;Musique classique;;3 · Choix de l'équipe;IA (Claude), à vérifier;non;non;1;;13.0;78.0
+PHI-29327;Philharmonie de Paris;Grande salle Pierre Boulez;Gaetano Donizetti / Lucia di Lammermoor;;Opéra en concert;Opéra et oratorio;Musique classique;2 · Équivalent clair;Règle;non;non;1;;13.0;138.0
+PHI-29203;Philharmonie de Paris;Grande salle Pierre Boulez;Hélène Grimaud;;Récital piano;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;98.0
+PHI-29285;Philharmonie de Paris;Grande salle Pierre Boulez;Johann Sebastian Bach / Passion selon saint Jean;;Concert vocal;Opéra et oratorio;Musique classique;3 · Choix de l'équipe;Équipe (audit Philharmonie);non;non;1;;13.0;73.0
+PHI-29690;Philharmonie de Paris;Grande salle Pierre Boulez;Felix Mendelssohn / Elias;;Concert vocal;Opéra et oratorio;Musique classique;3 · Choix de l'équipe;Équipe (audit Philharmonie);non;non;2;;13.0;68.0
+PHI-29369;Philharmonie de Paris;Grande salle Pierre Boulez;Dee Dee Bridgewater;;Concert;Jazz, Musiques du monde;;3 · Choix de l'équipe;Équipe (audit Philharmonie);non;non;1;;40.0;63.0
+PHI-29345;Philharmonie de Paris;Grande salle Pierre Boulez;Sir András Schiff;;Récital piano;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;113.0
+PHI-29399;Philharmonie de Paris;Grande salle Pierre Boulez;Filarmónica Joven de Colombia / Andrés Orozco-Estrada;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;38.0
+PHI-29665;Philharmonie de Paris;Grande salle Pierre Boulez;Juliette et Roméo;;Concert en famille – Nouveaux récits (à partir de 8 ans);Famille, Jeune public;Musique classique;2 · Équivalent clair;Règle;non;non;2;;16.0;16.0
+PHI-29304;Philharmonie de Paris;Grande salle Pierre Boulez;Benjamin Bernheim / Carrie-Ann Matheson;;Récital vocal;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;13.0;88.0
+PHI-29243;Philharmonie de Paris;Grande salle Pierre Boulez;Beethoven 7;;Concert symphonique;Musique classique;;2 · Équivalent clair;Règle;non;non;1;;12.0;79.0
+DOM-675168;Dôme de Paris;Grande salle;La Ch'tite Soirée (Dany Boon et ses amis);;One man show / TM : Humour Et One (wo)man Show;Humour;;2 · Équivalent clair;Règle;non;non;1;tout assis (2 200 à 4 400);20;55
+DOM-668474;Dôme de Paris;Grande salle;Le Roi Soleil;;Comédie musicale / TM : Spectacle Et Comedie Musicale;Comédie musicale;;1 · Libellé identique;Règle;oui;non;21;tout assis (2 200 à 4 400);25;98
+DOM-653166;Dôme de Paris;Grande salle;L'Âge Bête (Michèle Laroque et Kad Merad);;Spectacle / TM : Humour Et One (wo)man Show;Humour;Spectacle, Evènement;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;non;non;2;tout assis (2 200 à 4 400);39;79
+DOM-653398;Dôme de Paris;Grande salle;Redouane Bougheraba – Mon premier spectacle;;One man show / TM : Humour Et One (wo)man Show;Humour;;2 · Équivalent clair;Règle;non;non;4;tout assis (2 200 à 4 400);39;88
+DOM-659601;Dôme de Paris;Grande salle;Forever – The best show about the King of Pop;;Spectacle / TM : Concert;Variété internationale;Spectacle, Evènement;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;oui;non;2;tout assis (2 200 à 4 400);45;98
+DOM-653842;Dôme de Paris;Grande salle;Gilbert Montagné – L'amour dans ses mains;;Concert / TM : Concert;Variété française;;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;non;non;1;tout assis (2 200 à 4 400);40;120
+DOM-646070;Dôme de Paris;Grande salle;Cheb Mami;;Concert / TM : Concert;Jazz, Musiques du monde;;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;non;non;1;tout assis (2 200 à 4 400);49;95
+DOM-648006;Dôme de Paris;Grande salle;RFM Party 80 – Les 20 ans;;Concert / TM : Concert;Variété française;;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;oui;non;1;tout assis (2 200 à 4 400);30;75
+DOM-653198;Dôme de Paris;Grande salle;L5 on Stage;;Concert / TM : Concert;Variété française;Pop, Rock;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;oui;non;1;tout assis (2 200 à 4 400);40;75
+DOM-652112;Dôme de Paris;Grande salle;Worlds Apart – 30th Anniversary;;Concert / TM : Concert;Variété internationale;Pop, Rock;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;oui;non;1;tout assis (2 200 à 4 400);40;75
+DOM-655260;Dôme de Paris;Grande salle;The Rise (RB Dance Company);;Spectacle / TM : Spectacle Et Comedie Musicale;Comédie musicale;Danse, Ballet;2 · Équivalent clair;Règle;non;non;42;tout assis (2 200 à 4 400);14;119
+DOM-661523;Dôme de Paris;Grande salle;KPOP Night;;Spectacle / TM : Concert;K-pop;;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;non;non;1;assis/debout (4 700 à 5 200);36;64
+DOM-678974;Dôme de Paris;Grande salle;Hatim Ammor – 25 ans de carrière;;Concert / TM : Concert;Jazz, Musiques du monde;;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;non;non;1;tout assis (2 200 à 4 400);35;69
+DOM-678807;Dôme de Paris;Grande salle;Adam, la voix légendaire;;Concert / TM : Concert;Variété internationale;;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;non;non;1;tout assis (2 200 à 4 400);55;145
+DOM-663862;Dôme de Paris;Grande salle;Electro Symphony – Orchestra Dance Party;;Concert / TM : Concert;Electro, Techno;Musique classique;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;non;non;1;assis/debout (4 700 à 5 200);35;89
+DOM-652121;Dôme de Paris;Grande salle;Bénabar;;Concert / TM : Concert;Variété française;;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;non;non;1;tout assis (2 200 à 4 400);45;99
+DOM-674246;Dôme de Paris;Grande salle;Dany Brillant – Le bal de l'amour;;Concert / TM : Concert;Variété française;;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;non;non;1;assis/debout (4 700 à 5 200);49;80
+DOM-648176;Dôme de Paris;Grande salle;Les Années 80, la tournée;;Concert / TM : Concert;Variété française;Variété internationale;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;oui;non;1;tout assis (2 200 à 4 400);49;69
+DOM-624343;Dôme de Paris;Grande salle;Bonne Nouvelle;;Comédie musicale / TM : Danse;Comédie musicale;Danse, Ballet;1 · Libellé identique;Règle;non;non;1;tout assis (2 200 à 4 400);25;100
+DOM-674627;Dôme de Paris;Grande salle;Yanns – Le Phénoménal Re-Tour;;Concert / TM : Concert;Variété française;Rap, Hip-Hop, RnB;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;non;non;1;tout assis (2 200 à 4 400);38;61
+DOM-652808;Dôme de Paris;Grande salle;I Gotta Feeling – Saison 3;;Concert / TM : Concert;Variété internationale;;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;oui;non;2;assis/debout (4 700 à 5 200);30;70
+DOM-668123;Dôme de Paris;Grande salle;Salut les copains;;Concert / TM : Concert;Variété française;;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;oui;non;1;tout assis (2 200 à 4 400);46;66
+DOM-680772;Dôme de Paris;Grande salle;The Beatles Symphony Club;;Concert / TM : Concert;Pop, Rock;Musique classique;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;oui;non;1;tout assis (2 200 à 4 400);34;105
+DOM-673235;Dôme de Paris;Grande salle;Mania – The ABBA Tribute;;Concert / TM : Concert;Variété internationale;;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;oui;non;1;tout assis (2 200 à 4 400);44;99
+DOM-675107;Dôme de Paris;Grande salle;Dalida in Paradisco;;Spectacle / TM : Spectacle Et Comedie Musicale;Comédie musicale;Variété française;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;oui;non;;tout assis (2 200 à 4 400);29;115
+DOM-681571;Dôme de Paris;Grande salle;Paul de Saint Sernin;;One man show / TM : Humour Et One (wo)man Show;Humour;;2 · Équivalent clair;Règle;non;non;1;tout assis (2 200 à 4 400);29;69
+DOM-679377;Dôme de Paris;Grande salle;The Rock Symphony Orchestra;;Concert / TM : Concert;Pop, Rock;Musique classique;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;oui;non;2;tout assis (2 200 à 4 400);30;87
+DOM-668117;Dôme de Paris;Grande salle;Les Dix Commandements (troupe originale, version concert);;Concert / TM : Concert;Comédie musicale;;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;oui;non;1;tout assis (2 200 à 4 400);54;79
+DOM-679620;Dôme de Paris;Grande salle;Festival mondial de la magie;;Spectacle / TM : Spectacle Et Comedie Musicale;Magie, Illusion;Famille, Jeune public;2 · Équivalent clair;Règle;non;non;2;tout assis (2 200 à 4 400);45;95
+DOM-680538;Dôme de Paris;Grande salle;The World of Queen;;Concert / TM : Concert;Pop, Rock;;3 · Choix de l'équipe;Agent IA du Dôme (Claude), à vérifier;oui;non;1;tout assis (2 200 à 4 400);45;69
+TCE-les-pecheurs-de-perles;Théâtre des Champs-Élysées;Grande salle;Les Pêcheurs de perles;;Opéra;Opéra et oratorio;;2 · Équivalent clair;Règle;non;non;;fixe (1 965);5;190
+TCE-grand-concert-de-noel;Théâtre des Champs-Élysées;Grande salle;Grand concert de Noël;;Orchestre;Musique classique;;2 · Équivalent clair;Règle;non;non;;fixe (1 965);5;95
+TCE-cirque-le-roux;Théâtre des Champs-Élysées;Grande salle;Cirque Le Roux;;Danse;Spectacle, Evènement;Danse, Ballet;3 · Choix de l'équipe;Équipe (audit TCE, ChatGPT), à vérifier;non;non;;fixe (1 965);15;95
+TCE-ballet-de-l-opera-de-lyon;Théâtre des Champs-Élysées;Grande salle;Ballet de l'Opéra de Lyon;;Danse;Danse, Ballet;;1 · Libellé identique;Règle;non;non;;fixe (1 965);15;95
+TCE-casse-noisette;Théâtre des Champs-Élysées;Grande salle;Casse-Noisette;;En famille;Famille, Jeune public;Danse, Ballet;2 · Équivalent clair;Règle;non;non;;fixe (1 965);10;40

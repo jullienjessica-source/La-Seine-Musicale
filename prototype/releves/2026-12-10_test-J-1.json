@@ -1,0 +1,18 @@
+{"date_heure_releve":"2026-12-10 12:30","methode":"Relevé automatique (Claude, navigateur) – test J-1","releve_par":"Claude",
+"nouvelles_representations":[],
+"observations":[
+{"id_representation":"PHI-145632","statut_origine":"(aucun message)","statut_commun":"Disponible","source":"https://philharmoniedeparis.fr (liste)","remarque":"Test J-1","categories":[
+ {"categorie":"Cat. 1","prix_eur":69,"epuisee":"non"},{"categorie":"Cat. 2","prix_eur":58,"epuisee":"non"},{"categorie":"Cat. 3","prix_eur":48,"epuisee":"non"},
+ {"categorie":"Cat. 4","prix_eur":33,"epuisee":"oui"},{"categorie":"Cat. 5","prix_eur":22,"epuisee":"oui"},{"categorie":"Cat. 6","prix_eur":12,"epuisee":"oui"}]},
+{"id_representation":"TCE-les-pecheurs-de-perles-20261211","statut_origine":"Limited availability (de 10 à 190 €)","statut_commun":"Limité","source":"https://billetterie.theatrechampselysees.fr (calendrier)","remarque":"Était complet le 10/12 à 11h55 : places remises en vente","categories":[]},
+{"id_representation":"PHI-145711","statut_origine":"Dernières places","statut_commun":"Limité","source":"https://philharmoniedeparis.fr (liste)","remarque":"","categories":[
+ {"categorie":"Cat. 1","prix_eur":88,"epuisee":"non"},{"categorie":"Cat. 2","prix_eur":78,"epuisee":"non"},{"categorie":"Cat. 3","prix_eur":62,"epuisee":"oui"},
+ {"categorie":"Cat. 4","prix_eur":42,"epuisee":"oui"},{"categorie":"Cat. 5","prix_eur":27,"epuisee":"oui"},{"categorie":"Cat. 6","prix_eur":13,"epuisee":"oui"}]},
+{"id_representation":"PHI-145638","statut_origine":"Dernières places","statut_commun":"Limité","source":"https://philharmoniedeparis.fr (liste)","remarque":"","categories":[
+ {"categorie":"Cat. 1","prix_eur":93,"epuisee":"non"},{"categorie":"Cat. 2","prix_eur":83,"epuisee":"non"},{"categorie":"Cat. 3","prix_eur":72,"epuisee":"non"},
+ {"categorie":"Cat. 4","prix_eur":47,"epuisee":"oui"},{"categorie":"Cat. 5","prix_eur":27,"epuisee":"oui"},{"categorie":"Cat. 6","prix_eur":13,"epuisee":"oui"}]},
+{"id_representation":"PHI-145851","statut_origine":"Dernières places","statut_commun":"Limité","source":"https://philharmoniedeparis.fr (liste)","remarque":"","categories":[
+ {"categorie":"Cat. 1","prix_eur":73,"epuisee":"non"},{"categorie":"Cat. 2","prix_eur":58,"epuisee":"oui"},{"categorie":"Cat. 3","prix_eur":40,"epuisee":"oui"}]},
+{"id_representation":"PHI-145853","statut_origine":"Dernières places","statut_commun":"Limité","source":"https://philharmoniedeparis.fr (liste)","remarque":"","categories":[
+ {"categorie":"Cat. 1","prix_eur":73,"epuisee":"non"},{"categorie":"Cat. 2","prix_eur":58,"epuisee":"oui"},{"categorie":"Cat. 3","prix_eur":40,"epuisee":"oui"}]}
+]}

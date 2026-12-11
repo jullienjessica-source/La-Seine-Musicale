@@ -1,0 +1,62 @@
+# Relevé manuel assisté (Claude, navigateur) - source : https://philharmoniedeparis.fr/fr/agenda-selection/prochains-evenements-dans-la-grande-salle-pierre-boulez - consulté le 2026-12-09 vers 12h (Paris). Liste affichée tronquée au 2027-03-06.
+performance_eid;event_eid;date_heure;categorie_site;titre;nb_categories;nb_categories_epuisees;prix_min;prix_max;grille(*=epuise);statut
+147763;29625;2026-12-09 20:00:00;Concert symphonique;"Orchestre de Paris / Orchestre du Conservatoire de Paris / Klaus Mäkelä";6;3;13;68;13*|27*|32*|47|58|68;Dernières places
+147767;29627;2026-12-10 20:00:00;Concert symphonique;"Orchestre de Paris / Orchestre du Conservatoire de Paris / Klaus Mäkelä";0;0;;;Réservé exclusivement aux moins de 28 ans - 11€;
+145632;29242;2026-12-11 20:00:00;Concert symphonique;"Symphonie Alpestre";6;3;12;69;12*|22*|33*|48|58|69;
+145907;29432;2026-12-12 11:00:00;Concert en famille (à partir de 3 ans);"Les drôles de petites bêtes";1;1;16;16;16*;Indisponible – Liste d’attente
+145711;29263;2026-12-12 20:00:00;Concert vocal;"Jordi Savall / Antonio Vivaldi";6;5;13;88;13*|27*|42*|62*|78*|88;Dernières places
+145559;29230;2026-12-13 18:00:00;Concert symphonique;"Rotterdam Philharmonic Orchestra / Lahav Shani";6;6;13;113;13*|32*|57*|82*|93*|113*;Indisponible – Liste d’attente
+145638;29248;2026-12-14 20:00:00;Concert symphonique;"Orchestre de l’Opéra national de Paris / Thomas Adès";6;2;13;93;13*|27|47*|72|83|93;
+145793;29333;2026-12-15 20:00:00;Opéra en concert;"Haendel / Mozart / Acis et Galatée";6;1;13;88;13*|27|42|62|78|88;
+147765;29626;2026-12-16 20:00:00;Concert symphonique;"Orchestre de Paris / Alan Gilbert";6;1;13;68;13*|27|32|47|58|68;Dernières places
+147766;29626;2026-12-17 20:00:00;Concert symphonique;"Orchestre de Paris / Alan Gilbert";6;1;13;68;13*|27|32|47|58|68;
+145908;29433;2026-12-18 20:00:00;Concert vocal;"Ça, c’est de la musique !";6;0;13;38;13|17|22|28|33|38;
+145851;29390;2026-12-19 20:00:00;Ciné-concert;"Les Demoiselles de Rochefort";3;2;40;73;40*|58*|73;Dernières places
+145852;29390;2026-12-20 15:00:00;Ciné-concert;"Les Demoiselles de Rochefort";3;2;40;73;40*|58*|73;Dernières places
+145853;29390;2026-12-20 20:00:00;Ciné-concert;"Les Demoiselles de Rochefort";3;2;40;73;40*|58*|73;Dernières places
+145525;29208;2027-01-07 20:00:00;Spectacle;"Portrait d’orchestre";6;2;13;68;13*|27*|32|47|58|68;
+146270;29544;2027-01-08 20:00:00;Spectacle;"Portrait d’orchestre";0;0;;;Réservé exclusivement aux moins de 28 ans - 11€;
+145527;29208;2027-01-09 20:00:00;Spectacle;"Portrait d’orchestre";6;1;13;68;13*|27|32|47|58|68;
+145981;29489;2027-01-13 20:00:00;Concert;"...explosante-fixe...";6;3;13;45;13*|20*|25*|30|40|45;
+145909;29434;2027-01-14 20:00:00;Concert symphonique;"Éternels";6;0;13;38;13|17|22|28|33|38;
+145446;29179;2027-01-15 20:00:00;Concert symphonique;"Éclats John Adams (1)";6;0;13;73;13|27|35|52|63|73;
+145447;29180;2027-01-16 20:00:00;Concert symphonique;"Éclats John Adams (2)";6;2;13;73;13*|27|35*|52|63|73;Dernières places
+145753;29298;2027-01-17 16:00:00;Opéra en concert;"Georges Bizet / Les Pêcheurs de perles";6;1;13;93;13*|27|47|72|83|93;
+145441;29174;2027-01-18 20:00:00;Récital piano;"Khatia Buniatishvili";6;6;13;93;13*|27*|47*|72*|83*|93*;Indisponible – Liste d’attente
+147796;29674;2027-01-19 20:00:00;Concert symphonique;"Chostakovitch 10";6;2;13;68;13*|27*|32|47|58|68;
+147797;29674;2027-01-20 20:00:00;Concert symphonique;"Chostakovitch 10";6;1;13;68;13*|27|32|47|58|68;
+145512;29196;2027-01-21 20:00:00;Concert symphonique;"Chicago Symphony Orchestra / Klaus Mäkelä (1)";6;4;13;153;13*|42*|72*|98*|123|153;Dernières places
+145513;29197;2027-01-22 20:00:00;Concert symphonique;"Chicago Symphony Orchestra / Klaus Mäkelä (2)";6;4;13;153;13*|42*|72*|98*|123|153;Dernières places
+145856;29392;2027-01-23 20:00:00;Concert;"Chilly Gonzales / La Rumeur";3;3;37;58;37*|45*|58*;Indisponible – Liste d’attente
+145910;29435;2027-01-25 20:00:00;Concert symphonique;"L’âme romantique";6;0;13;38;13|17|22|28|33|38;
+145836;29376;2027-01-26 20:00:00;Concert vocal;"Johann Sebastian Bach / Messe en si";6;6;13;78;13*|27*|37*|57*|68*|78*;Indisponible – Liste d’attente
+147801;29676;2027-01-27 20:00:00;Concert symphonique;"Hommage à Herbert Blomstedt";6;1;13;68;13*|27|32|47|58|68;
+147802;29676;2027-01-28 20:00:00;Concert symphonique;"Hommage à Herbert Blomstedt";6;1;13;68;13*|27|32|47|58|68;
+149730;30130;2027-01-29 20:00:00;Concert;"Soundwalk Collective & Patti Smith";3;1;40;63;40*|48|63;Dernières places
+149979;30172;2027-01-30 22:00:00;Concert;"Beaubourg mon amour, la nuit";0;0;;;40€;
+145749;29296;2027-02-01 19:30:00;Musique de chambre;"Gautier Capuçon / Frank Braley";6;0;13;73;13|27|35|52|63|73;
+145844;29383;2027-02-02 20:00:00;Récital piano;"Lucas Debargue";6;0;13;68;13|27|32|47|58|68;
+147799;29677;2027-02-03 20:00:00;Concert symphonique;"Orchestre de Paris / Bar Avni";6;1;13;58;13*|27|32|42|48|58;
+147800;29677;2027-02-04 20:00:00;Concert symphonique;"Orchestre de Paris / Bar Avni";6;0;13;58;13|27|32|42|48|58;
+145624;29234;2027-02-06 15:00:00;Concert symphonique;"Éblouissant";6;1;13;48;13*|22|27|32|43|48;
+145534;29212;2027-02-06 20:00:00;Concert symphonique;"Münchner Philharmoniker / Lahav Shani";6;6;13;123;13*|32*|57*|87*|98*|123*;Indisponible – Liste d’attente
+145817;29356;2027-02-07 16:00:00;Ciné-concert;"Metropolis";3;3;15;35;15*|25*|35*;Indisponible – Liste d’attente
+147805;29689;2027-02-10 20:00:00;Concert symphonique;"Orchestre de Paris / James Gaffigan";6;0;13;58;13|27|32|42|48|58;
+147806;29689;2027-02-11 20:00:00;Concert symphonique;"Orchestre de Paris / James Gaffigan";6;0;13;58;13|27|32|42|48|58;
+145637;29247;2027-02-12 20:00:00;Concert symphonique;"Titan";6;0;12;69;12|22|33|48|58|69;
+145859;29394;2027-02-13 20:00:00;Concert;"Avishai Cohen";3;3;40;73;40*|58*|73*;Indisponible – Liste d’attente
+145778;29319;2027-02-15 20:00:00;Concert symphonique;"Orchestre national du Capitole de Toulouse / Tarmo Peltokoski";6;0;13;58;13|27|32|42|48|58;
+145626;29236;2027-02-20 15:00:00;Concert symphonique;"Atlantic";6;1;13;48;13*|22|27|32|43|48;
+145522;29206;2027-02-20 20:00:00;Concert;"Daniil Trifonov / Berliner Barock Solisten";6;1;13;78;13*|27|37|57|68|78;
+145786;29327;2027-02-21 16:00:00;Opéra en concert;"Gaetano Donizetti / Lucia di Lammermoor";6;1;13;138;13*|37|67|87|113|138;
+145519;29203;2027-02-22 20:00:00;Récital piano;"Hélène Grimaud";6;4;13;98;13*|27*|47*|77|88|98*;Dernières places
+145733;29285;2027-02-23 20:00:00;Concert vocal;"Johann Sebastian Bach / Passion selon saint Jean";6;1;13;73;13*|27|35|52|63|73;
+147807;29690;2027-02-25 20:00:00;Concert vocal;"Felix Mendelssohn / Elias";6;0;13;68;13|27|32|47|58|68;
+147808;29690;2027-02-26 20:00:00;Concert vocal;"Felix Mendelssohn / Elias";6;0;13;68;13|27|32|47|58|68;
+145832;29369;2027-02-28 19:00:00;Concert;"Dee Dee Bridgewater";3;3;40;63;40*|48*|63*;Indisponible – Liste d’attente
+145805;29345;2027-03-01 20:00:00;Récital piano;"Sir András Schiff";6;1;13;113;13*|32|57|82|93|113;
+145863;29399;2027-03-02 20:00:00;Concert symphonique;"Filarmónica Joven de Colombia / Andrés Orozco-Estrada";6;0;13;38;13|17|22|28|33|38;
+147786;29665;2027-03-03 15:00:00;Concert en famille – Nouveaux récits (à partir de 8 ans);"Juliette et Roméo";1;0;16;16;16;
+145763;29304;2027-03-03 20:00:00;Récital vocal;"Benjamin Bernheim / Carrie-Ann Matheson";6;0;13;88;13|27|42|62|78|88;
+145633;29243;2027-03-05 20:00:00;Concert symphonique;"Beethoven 7";6;4;12;79;12*|22*|33*|53*|69|79;Dernières places
+147787;29665;2027-03-06 11:00:00;Concert en famille – Nouveaux récits (à partir de 8 ans);"Juliette et Roméo";1;0;16;16;16;

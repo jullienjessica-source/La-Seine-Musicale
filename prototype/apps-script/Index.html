@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<base target="_top">
+<meta charset="utf-8">
+<style>
+:root{--bg:#faf9f5;--panel:#fff;--fg:#1f1e1d;--mut:#6b6a66;--line:#e3e1da;--acc:#2f6fb0;--bad:#b3261e;--warn:#b26a00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.vj{max-width:1180px;margin:0 auto;padding:28px 20px 60px;display:grid;gap:28px}
+h1{font:400 clamp(26px,4vw,38px)/1.1 Georgia,serif;margin:0}
+h2{font-size:18px;font-weight:600;margin:0 0 6px}
+.lead{margin:8px 0 0;max-width:70ch}.note{color:var(--mut);font-size:13px;margin:0 0 12px;max-width:80ch}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+.kpi b{display:block;font:400 34px/1.1 Georgia,serif}.kpi span{font-size:13px;color:var(--mut)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:13px;color:var(--mut)}
+select{font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg)}
+.alert{border:1px solid var(--warn);border-left:6px solid var(--warn);border-radius:10px;padding:16px;background:#fff7ec}
+.alert.ok{border-color:var(--line);background:var(--panel)}.alert ul{margin:8px 0 0;padding-left:1.2em}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19em),1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;display:grid;gap:8px;align-content:start}
+.meta{display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}.t{font-weight:600}.g{font-size:13px;color:var(--mut)}
+.bar{position:relative;height:14px;border-radius:7px;background:#eceae4;overflow:hidden}
+.fill{position:absolute;inset:0 auto 0 0}.band{position:absolute;top:0;bottom:0;background:repeating-linear-gradient(135deg,#0003 0 3px,transparent 3px 7px)}
+.pct{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.pct b{font:400 28px/1 Georgia,serif}.pct span{font-size:13px;color:var(--mut)}
+.badge{display:inline-block;justify-self:start;font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line)}
+.badge.c{background:var(--bad);color:#fff;border-color:transparent}.badge.l,.badge.w{background:var(--warn);color:#fff;border-color:transparent}.badge.n{border-style:dashed}
+.chips{display:flex;flex-wrap:wrap;gap:4px}.chip{font-size:12px;padding:1px 6px;border-radius:4px;border:1px solid var(--line)}
+.chip.x{text-decoration:line-through;color:var(--mut);background:#f1efe9}
+.scroll{overflow:auto;max-height:520px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:6px 10px;border-bottom:1px solid var(--line);text-align:left}
+th{position:sticky;top:0;background:var(--panel);font-weight:600}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.row{display:grid;grid-template-columns:minmax(8em,13em) 1fr auto;gap:10px;align-items:center;font-size:13px;margin:6px 0}
+.track{position:relative;height:12px}.rng{position:absolute;top:5px;height:2px;background:#bbb}
+.dot{position:absolute;top:1px;width:10px;height:10px;border-radius:50%;margin-left:-5px}
+details{max-width:80ch}
+</style>
+</head>
+<body>
+<div class="vj">
+<header><h1>Veille concurrents : remplissage et prix la veille du spectacle</h1>
+<p class="lead" id="lead">Chargement des données…</p></header>
+<div class="kpis">
+<div class="kpi"><b id="kSui">—</b><span>représentations suivies (4 salles)</span></div>
+<div class="kpi"><b id="kRel">—</b><span>relevées au moins une fois</span></div>
+<div class="kpi"><b id="kComp">—</b><span>complètes au dernier relevé</span></div>
+<div class="kpi"><b id="kAr">—</b><span>à relever dans les 7 prochains jours</span></div>
+</div>
+<div class="filters">Salle <select id="fSalle"></select> Genre <select id="fGenre"></select></div>
+<section id="alerte" class="alert ok"></section>
+<section><h2>Les prochains spectacles, relevé de la veille</h2>
+<p class="note">Barre foncée : minimum certain (catégories épuisées pondérées par leur part de jauge). Barre claire : jusqu’au taux estimé. Zone hachurée : reste possible jusqu’à 100 %. Prix barré : catégorie épuisée. <span id="fen"></span></p>
+<div class="cards" id="cartes"></div></section>
+<section><h2>Ce qui a bougé entre deux relevés</h2>
+<p class="note">Une catégorie épuisée qui redevient disponible signale des places remises en vente.</p>
+<div class="scroll"><table><thead><tr><th>Date</th><th>Spectacle</th><th>Salle</th><th>Épuisées, 1er relevé</th><th>Épuisées, dernier</th><th>Statut</th></tr></thead><tbody id="mouv"></tbody></table></div></section>
+<section><h2>Fourchette de prix par genre</h2>
+<p class="note">Prix le plus bas et le plus haut au dernier relevé ; le point plein est le prix haut médian.</p><div id="genres"></div></section>
+<section><h2>Base historique des relevés</h2>
+<p class="note">Chaque relevé s’ajoute sans effacer le précédent.</p>
+<div class="scroll"><table><thead><tr><th>Date</th><th>Salle</th><th>Spectacle</th><th>Genre</th><th>Relevé le</th><th class="n">J-</th><th>Statut</th><th class="n">Cat. épuisées</th><th class="n">Sur</th><th class="n">Rempl. min (%)</th><th class="n">Rempl. estimé (%)</th><th class="n">Prix min (€)</th><th class="n">Prix max (€)</th></tr></thead><tbody id="hist"></tbody></table></div></section>
+<details><summary>Méthode, sources et limites</summary>
+<p>Remplissage minimum = somme des parts de jauge des catégories épuisées. « Complet » ou « liste d’attente » = 100 %. Aucune salle ne publie de places vendues : le minimum est certain, le reste est estimé. Taux estimé = minimum + 50 % de l’écart restant si « dernières places », + 25 % si « disponible » ; pour l’Accor Arena et le Dôme, la lecture du plan remplace cette règle. Arrondi à 5 %.</p>
+<p>Parts de jauge : TCE estimé sur le plan (± 5 pts) ; Philharmonie en hypothèse (± 10 pts) ; Accor Arena et Dôme en hypothèse (± 15 et ± 10 pts), plus une lecture visuelle du plan déposé en capture (± 15 pts). Pour ces deux salles, on suit la programmation et les prix ; la veille, une alerte demande les captures de la billetterie.</p>
+<p>Sources : sites des salles (Philharmonie, TCE, Accor Arena, Dôme), captures de billetterie déposées par l’équipe. Lecture des pages et classement des genres : Claude (Anthropic). <span id="maj"></span></p>
+</details>
+</div>
+<script>
+let D={veille:[],prix:[]};const F={salle:'',genre:''};
+const $=id=>document.getElementById(id);
+const num=v=>v===null||v===undefined||v===''?null:+v;
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const loc=s=>{const [y,m,d]=s.slice(0,10).split('-').map(Number);return new Date(y,m-1,d)};
+const fdate=s=>s?loc(s).toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'}):'';
+const eur=v=>v===null||Number.isNaN(v)?'—':(Number.isInteger(v)?v:v.toFixed(2).replace('.',','))+' €';
+const h=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined&&x!==null)e.textContent=x;return e};
+const keep=r=>(!F.salle||r.salle===F.salle)&&(!F.genre||r.genre===F.genre);
+const CAPT=['Accor Arena','Dôme'];
+const besoin=r=>{const t=new Date(),d=new Date();d.setDate(t.getDate()+1);return CAPT.includes(r.salle)&&r.date>=ymd(t)&&r.date<=ymd(d)&&!(+r.num_releve>0&&num(r.jours_avant)!==null&&num(r.jours_avant)<=1)};
+const median=a=>{a=a.slice().sort((x,y)=>x-y);const m=a.length>>1;return a.length%2?a[m]:(a[m-1]+a[m])/2};
+const last=()=>D.veille.filter(r=>r.dernier==='oui');
+
+function kpis(){const l=last(),t=new Date(),e=new Date();e.setDate(t.getDate()+7);const a=ymd(t),b=ymd(e);
+ const comp=l.filter(r=>r.statut==='Complet').length,lim=l.filter(r=>r.statut==='Limité').length,rel=l.filter(r=>+r.num_releve>0).length;
+ $('kSui').textContent=l.length;$('kRel').textContent=rel;$('kComp').textContent=comp;
+ $('kAr').textContent=l.filter(r=>r.date>=a&&r.date<=b&&r.statut!=='Complet'&&r.statut!=='Programmation').length;
+ $('lead').textContent='Au dernier relevé, '+comp+' représentations concurrentes sont complètes et '+lim+' en dernières places, sur '+rel+' relevées au moins une fois.'}
+function filtres(){[['fSalle','salle','Toutes les salles'],['fGenre','genre','Tous les genres']].forEach(([id,col,all])=>{const el=$(id);
+ const o=[...new Set(D.veille.map(r=>r[col]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'fr'));
+ el.replaceChildren(new Option(all,''),...o.map(x=>new Option(x,x)));el.value=F[col];el.onchange=()=>{F[col]=el.value;dessiner()}})}
+function alerte(){const el=$('alerte');const l=last().filter(besoin).sort((a,b)=>(a.date+a.heure)<(b.date+b.heure)?-1:1);
+ el.className='alert'+(l.length?'':' ok');
+ if(!l.length){el.replaceChildren(h('h2',null,'Captures J-1 : rien en attente'),h('p','note','Aucun spectacle de l’Accor Arena ou du Dôme demain sans relevé.'));return}
+ const ul=h('ul');l.forEach(r=>ul.append(h('li',null,r.salle+' · '+r.titre+' · '+fdate(r.date)+(r.heure?' à '+r.heure.replace(':','h'):''))));
+ el.replaceChildren(h('h2',null,'Captures à fournir pour '+l.length+' spectacle'+(l.length>1?'s':'')),h('p','note','Déposez la liste des types de billet (catégories, prix, « Épuisé ») et le plan de salle. Claude les lit et met à jour les données.'),ul)}
+function pick(){const l=last().filter(keep);const t=new Date(),e=new Date();e.setDate(t.getDate()+7);const a=ymd(t),b=ymd(e);
+ let rows=l.filter(r=>r.date>=a&&r.date<=b),txt='Fenêtre : du '+fdate(a)+' au '+fdate(b)+'.';
+ if(!rows.length){rows=l.filter(r=>r.date>=a).slice(0,12);txt='Aucune date dans les 7 jours : voici les prochaines.'}
+ rows.sort((x,y)=>(x.date+x.heure)<(y.date+y.heure)?-1:1);return {rows:rows.slice(0,24),txt}}
+function cartes(){const {rows,txt}=pick();$('fen').textContent=txt;const el=$('cartes');
+ if(!rows.length){el.replaceChildren(h('p','note','Aucun spectacle pour ce filtre.'));return}
+ const pr={};D.prix.forEach(p=>(pr[p.cle]=pr[p.cle]||[]).push(p));
+ el.replaceChildren(...rows.map(r=>{const c=h('article','card');
+  const m=h('div','meta');m.append(h('span',null,r.salle),h('span',null,fdate(r.date)+(r.heure?' · '+r.heure.replace(':','h'):'')));
+  c.append(m,h('div','t',r.titre),h('div','g',r.genre));
+  const chips=()=>{const ch=h('div','chips');(pr[r.cle]||[]).forEach(x=>{const s=h('span','chip'+(x.epuisee==='oui'?' x':''),x.categorie.replace('Categorie','Cat.')+' '+eur(num(x.prix)));s.title=x.epuisee==='oui'?'Épuisée':x.epuisee==='non'?'En vente':'Prix publié';ch.append(s)});return ch};
+  if(r.statut==='Programmation'){c.append(besoin(r)?h('span','badge w','Capture à fournir'):h('span','badge n','Programmation · capture à J-1'));const ch=chips();
+   c.append(ch.childNodes.length?ch:h('div','g','Catégories et prix à compléter'),h('div','g',r.methode));return c}
+  if(r.statut==='Non relevé'){c.append(h('span','badge n','Pas encore relevé'),h('div','g',r.methode));return c}
+  const mn=num(r.remplissage_min),mg=num(r.marge)||0;const bar=h('div','bar');
+  if(mn!==null){const f=h('div','fill');f.style.width=mn+'%';f.style.background=r.statut==='Complet'?'var(--bad)':'var(--acc)';bar.append(f);
+   const es=num(r.remplissage_estime);if(es!==null&&es>mn){const b=h('div','fill');b.style.left=mn+'%';b.style.width=(es-mn)+'%';b.style.background='var(--acc)';b.style.opacity='.35';bar.append(b)}
+   if(mn<100){const b=h('div','band');b.style.left=(es??mn)+'%';b.style.width=(100-(es??mn))+'%';bar.append(b)}}
+  const pc=h('div','pct');pc.append(h('b',null,mn===null?'—':r.statut==='Complet'?'Complet':'≈ '+(num(r.remplissage_estime)??mn)+' %'));
+  if(r.statut!=='Complet'&&mn!==null)pc.append(h('span',null,'fourchette '+mn+' à 100 % · '+(r.cat_epuisees||'?')+' sur '+(r.cat_total||'?')+' catégories épuisées'));
+  if(mn===null)pc.append(h('span',null,'catégories épuisées non visibles'));
+  c.append(bar,pc,h('span','badge'+(r.statut==='Complet'?' c':r.statut==='Limité'?' l':''),r.statut==='Limité'?'Dernières places':r.statut));
+  const ep=num(r.estimation_plan);if(ep!==null)c.append(h('div','g','Lecture du plan : environ '+ep+' % (± '+(num(r.marge_plan)||15)+' pts)'));
+  const ch=chips();if(ch.childNodes.length)c.append(ch);
+  if(r.remarque&&r.remarque!=='Test J-1')c.append(h('div','g',r.remarque));
+  c.append(h('div','g','Relevé n°'+r.num_releve+' du '+fdate(r.date_releve)+' (J-'+r.jours_avant+') · '+r.methode));return c}))}
+function mouv(){const by={};D.veille.forEach(r=>{if(+r.num_releve>0&&keep(r))(by[r.id_representation]=by[r.id_representation]||[]).push(r)});
+ const f=r=>r.cat_epuisees===''?'—':r.cat_epuisees+' sur '+r.cat_total;
+ const rows=Object.values(by).filter(l=>l.length>1).map(l=>{l.sort((x,y)=>x.num_releve-y.num_releve);return [l[0],l[l.length-1]]}).sort((x,y)=>x[0].date<y[0].date?-1:1);
+ if(!rows.length){const tr=h('tr'),td=h('td',null,'Aucune représentation relevée deux fois pour ce filtre.');td.colSpan=6;tr.append(td);$('mouv').replaceChildren(tr);return}
+ $('mouv').replaceChildren(...rows.map(([a,z])=>{const tr=h('tr');const d=(+z.cat_epuisees||0)-(+a.cat_epuisees||0);
+  tr.append(h('td',null,fdate(a.date)),h('td',null,a.titre),h('td',null,a.salle),h('td',null,f(a)),h('td',null,f(z)+(d>0?' (+'+d+')':d<0?' ('+d+')':'')),h('td',null,a.statut===z.statut?z.statut:a.statut+' → '+z.statut));return tr}))}
+function genres(){const g={};last().filter(r=>r.prix_max!==''&&keep(r)).forEach(r=>(g[r.genre]=g[r.genre]||[]).push(r));
+ const rows=Object.entries(g).map(([genre,l])=>({genre,n:l.length,mn:Math.min(...l.map(r=>+r.prix_min)),md:median(l.map(r=>+r.prix_max)),mx:Math.max(...l.map(r=>+r.prix_max))})).sort((a,b)=>b.md-a.md);
+ const M=Math.max(1,...rows.map(r=>r.mx)),x=v=>(v/M*100)+'%';
+ $('genres').replaceChildren(...rows.map(r=>{const row=h('div','row');const tr=h('div','track');
+  const rg=h('div','rng');rg.style.left=x(r.mn);rg.style.width='calc('+x(r.mx-r.mn)+' + 1px)';
+  const d0=h('div','dot');d0.style.left=x(r.mn);d0.style.border='2px solid var(--acc)';d0.style.background='var(--bg)';
+  const d1=h('div','dot');d1.style.left=x(r.md);d1.style.background='var(--acc)';tr.append(rg,d0,d1);
+  row.append(h('span',null,r.genre),tr,h('span','g',eur(r.mn)+' à '+eur(r.md)+' · '+r.n+' dates'));return row}))}
+function hist(){const rows=D.veille.filter(r=>+r.num_releve>0&&keep(r)).sort((a,b)=>a.date===b.date?a.num_releve-b.num_releve:(a.date<b.date?-1:1));
+ $('hist').replaceChildren(...rows.map(r=>{const tr=h('tr');const td=(v,n)=>h('td',n?'n':null,v===''?'—':v);
+  tr.append(td(fdate(r.date)),td(r.salle),td(r.titre),td(r.genre),td(fdate(r.date_releve)),td(r.jours_avant,1),td(r.statut),td(r.cat_epuisees,1),td(r.cat_total,1),td(r.remplissage_min,1),td(r.remplissage_estime,1),td(r.prix_min,1),td(r.prix_max,1));return tr}))}
+function dessiner(){kpis();alerte();cartes();mouv();genres();hist()}
+google.script.run.withSuccessHandler(d=>{D=d;filtres();dessiner();if(d.maj)$('maj').textContent='Dernière mise à jour des données : '+new Date(d.maj).toLocaleString('fr-FR')+'.'})
+ .withFailureHandler(e=>{$('lead').textContent='Les données n’ont pas pu être chargées : '+e.message}).getData();
+</script>
+</body>
+</html>

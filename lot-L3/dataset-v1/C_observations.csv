@@ -1,0 +1,91 @@
+﻿id_representation;num_releve;date_heure_releve;jours_avant_spectacle;statut_origine;statut_commun;nb_categories;nb_categories_epuisees;categories_epuisees_texte;prix_min;prix_max;prix_min_encore_en_vente;places_disponibles;taux_indisponibilite;methode;releve_par;remarque
+PHI-147763;1;2026-12-09 12:00;0;Dernières places;Limité;6;3;3 sur 6;13.0;68.0;47.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-147767;1;2026-12-09 12:00;1;(aucun message);Disponible (aucun message);;;;;;;;;Relevé manuel assisté (Claude, navigateur);Jessica;tarif réservé moins de 28 ans
+PHI-145632;1;2026-12-09 12:00;2;(aucun message);Disponible (aucun message);6;3;3 sur 6;12.0;69.0;48.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145907;1;2026-12-09 12:00;3;Indisponible – Liste d’attente;Complet;1;1;1 sur 1;16.0;16.0;;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145711;1;2026-12-09 12:00;3;Dernières places;Limité;6;5;5 sur 6;13.0;88.0;88.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145559;1;2026-12-09 12:00;4;Indisponible – Liste d’attente;Complet;6;6;6 sur 6;13.0;113.0;;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145638;1;2026-12-09 12:00;5;(aucun message);Disponible (aucun message);6;2;2 sur 6;13.0;93.0;27.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145793;1;2026-12-09 12:00;6;(aucun message);Disponible (aucun message);6;1;1 sur 6;13.0;88.0;27.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-147765;1;2026-12-09 12:00;7;Dernières places;Limité;6;1;1 sur 6;13.0;68.0;27.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-147766;1;2026-12-09 12:00;8;(aucun message);Disponible (aucun message);6;1;1 sur 6;13.0;68.0;27.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145908;1;2026-12-09 12:00;9;(aucun message);Disponible (aucun message);6;0;0 sur 6;13.0;38.0;13.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145851;1;2026-12-09 12:00;10;Dernières places;Limité;3;2;2 sur 3;40.0;73.0;73.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145852;1;2026-12-09 12:00;11;Dernières places;Limité;3;2;2 sur 3;40.0;73.0;73.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145853;1;2026-12-09 12:00;11;Dernières places;Limité;3;2;2 sur 3;40.0;73.0;73.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145525;1;2026-12-09 12:00;29;(aucun message);Disponible (aucun message);6;2;2 sur 6;13.0;68.0;32.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-146270;1;2026-12-09 12:00;30;(aucun message);Disponible (aucun message);;;;;;;;;Relevé manuel assisté (Claude, navigateur);Jessica;tarif réservé moins de 28 ans
+PHI-145527;1;2026-12-09 12:00;31;(aucun message);Disponible (aucun message);6;1;1 sur 6;13.0;68.0;27.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145981;1;2026-12-09 12:00;35;(aucun message);Disponible (aucun message);6;3;3 sur 6;13.0;45.0;30.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145909;1;2026-12-09 12:00;36;(aucun message);Disponible (aucun message);6;0;0 sur 6;13.0;38.0;13.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145446;1;2026-12-09 12:00;37;(aucun message);Disponible (aucun message);6;0;0 sur 6;13.0;73.0;13.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145447;1;2026-12-09 12:00;38;Dernières places;Limité;6;2;2 sur 6;13.0;73.0;27.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145753;1;2026-12-09 12:00;39;(aucun message);Disponible (aucun message);6;1;1 sur 6;13.0;93.0;27.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145441;1;2026-12-09 12:00;40;Indisponible – Liste d’attente;Complet;6;6;6 sur 6;13.0;93.0;;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-147796;1;2026-12-09 12:00;41;(aucun message);Disponible (aucun message);6;2;2 sur 6;13.0;68.0;32.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-147797;1;2026-12-09 12:00;42;(aucun message);Disponible (aucun message);6;1;1 sur 6;13.0;68.0;27.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145512;1;2026-12-09 12:00;43;Dernières places;Limité;6;4;4 sur 6;13.0;153.0;123.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145513;1;2026-12-09 12:00;44;Dernières places;Limité;6;4;4 sur 6;13.0;153.0;123.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145856;1;2026-12-09 12:00;45;Indisponible – Liste d’attente;Complet;3;3;3 sur 3;37.0;58.0;;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145910;1;2026-12-09 12:00;47;(aucun message);Disponible (aucun message);6;0;0 sur 6;13.0;38.0;13.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145836;1;2026-12-09 12:00;48;Indisponible – Liste d’attente;Complet;6;6;6 sur 6;13.0;78.0;;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-147801;1;2026-12-09 12:00;49;(aucun message);Disponible (aucun message);6;1;1 sur 6;13.0;68.0;27.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-147802;1;2026-12-09 12:00;50;(aucun message);Disponible (aucun message);6;1;1 sur 6;13.0;68.0;27.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-149730;1;2026-12-09 12:00;51;Dernières places;Limité;3;1;1 sur 3;40.0;63.0;48.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-149979;1;2026-12-09 12:00;52;(aucun message);Disponible (aucun message);1;0;0 sur 1;40;40;40;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145749;1;2026-12-09 12:00;54;(aucun message);Disponible (aucun message);6;0;0 sur 6;13.0;73.0;13.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145844;1;2026-12-09 12:00;55;(aucun message);Disponible (aucun message);6;0;0 sur 6;13.0;68.0;13.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-147799;1;2026-12-09 12:00;56;(aucun message);Disponible (aucun message);6;1;1 sur 6;13.0;58.0;27.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-147800;1;2026-12-09 12:00;57;(aucun message);Disponible (aucun message);6;0;0 sur 6;13.0;58.0;13.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145624;1;2026-12-09 12:00;59;(aucun message);Disponible (aucun message);6;1;1 sur 6;13.0;48.0;22.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145534;1;2026-12-09 12:00;59;Indisponible – Liste d’attente;Complet;6;6;6 sur 6;13.0;123.0;;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145817;1;2026-12-09 12:00;60;Indisponible – Liste d’attente;Complet;3;3;3 sur 3;15.0;35.0;;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-147805;1;2026-12-09 12:00;63;(aucun message);Disponible (aucun message);6;0;0 sur 6;13.0;58.0;13.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-147806;1;2026-12-09 12:00;64;(aucun message);Disponible (aucun message);6;0;0 sur 6;13.0;58.0;13.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145637;1;2026-12-09 12:00;65;(aucun message);Disponible (aucun message);6;0;0 sur 6;12.0;69.0;12.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145859;1;2026-12-09 12:00;66;Indisponible – Liste d’attente;Complet;3;3;3 sur 3;40.0;73.0;;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145778;1;2026-12-09 12:00;68;(aucun message);Disponible (aucun message);6;0;0 sur 6;13.0;58.0;13.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145626;1;2026-12-09 12:00;73;(aucun message);Disponible (aucun message);6;1;1 sur 6;13.0;48.0;22.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145522;1;2026-12-09 12:00;73;(aucun message);Disponible (aucun message);6;1;1 sur 6;13.0;78.0;27.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145786;1;2026-12-09 12:00;74;(aucun message);Disponible (aucun message);6;1;1 sur 6;13.0;138.0;37.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145519;1;2026-12-09 12:00;75;Dernières places;Limité;6;4;4 sur 6;13.0;98.0;77.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145733;1;2026-12-09 12:00;76;(aucun message);Disponible (aucun message);6;1;1 sur 6;13.0;73.0;27.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-147807;1;2026-12-09 12:00;78;(aucun message);Disponible (aucun message);6;0;0 sur 6;13.0;68.0;13.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-147808;1;2026-12-09 12:00;79;(aucun message);Disponible (aucun message);6;0;0 sur 6;13.0;68.0;13.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145832;1;2026-12-09 12:00;81;Indisponible – Liste d’attente;Complet;3;3;3 sur 3;40.0;63.0;;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145805;1;2026-12-09 12:00;82;(aucun message);Disponible (aucun message);6;1;1 sur 6;13.0;113.0;32.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145863;1;2026-12-09 12:00;83;(aucun message);Disponible (aucun message);6;0;0 sur 6;13.0;38.0;13.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-147786;1;2026-12-09 12:00;84;(aucun message);Disponible (aucun message);1;0;0 sur 1;16.0;16.0;16.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145763;1;2026-12-09 12:00;84;(aucun message);Disponible (aucun message);6;0;0 sur 6;13.0;88.0;13.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-145633;1;2026-12-09 12:00;86;Dernières places;Limité;6;4;4 sur 6;12.0;79.0;69.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+PHI-147787;1;2026-12-09 12:00;87;(aucun message);Disponible (aucun message);1;0;0 sur 1;16.0;16.0;16.0;;;Relevé manuel assisté (Claude, navigateur);Jessica;
+DOM-675168-202612092030;1;2026-12-09 11:05 UTC;0;(pas de statut sur Ticketmaster);Inconnu;4;1;1 sur 4;20;55;20.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;prix « Dès » = tarif réduit, exclu du prix en vente
+DOM-668474-202612192030;1;2026-12-09 11:09 UTC;10;(pas de statut sur Ticketmaster);Inconnu;5;1;1 sur 5;25;98;48.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-653166-202701292000;1;2026-12-09 11:06 UTC;51;(pas de statut sur Ticketmaster);Inconnu;4;0;0 sur 4;39;79;39.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-653398-202702032000;1;2026-12-09 11:06 UTC;56;(pas de statut sur Ticketmaster);Inconnu;5;1;1 sur 5;39;88;39.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-659601-202702092030;1;2026-12-09 11:09 UTC;62;(pas de statut sur Ticketmaster);Inconnu;4;1;1 sur 4;45;98;45.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;prix « Dès » = tarif réduit, exclu du prix en vente
+DOM-653842-202702142000;1;2026-12-09 11:09 UTC;67;(pas de statut sur Ticketmaster);Inconnu;4;0;0 sur 4;40;120;40.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-646070-202702132030;1;2026-12-09 11:09 UTC;66;(pas de statut sur Ticketmaster);Inconnu;5;0;0 sur 5;49;95;49.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-648006-202702182000;1;2026-12-09 11:09 UTC;71;(pas de statut sur Ticketmaster);Inconnu;4;0;0 sur 4;30;75;30.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-653198-202702192000;1;2026-12-09 11:09 UTC;72;(pas de statut sur Ticketmaster);Inconnu;4;0;0 sur 4;40;75;40.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-652112-202702202000;1;2026-12-09 11:09 UTC;73;(pas de statut sur Ticketmaster);Inconnu;4;1;1 sur 4;40;75;40.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-655260-202702281500;1;2026-12-09 11:09 UTC;81;(pas de statut sur Ticketmaster);Inconnu;8;1;1 sur 8;14;119;29.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-661523-202705052000;1;2026-12-09 11:10 UTC;147;(pas de statut sur Ticketmaster);Inconnu;3;0;0 sur 3;36;64;36.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-678974-202705072000;1;2026-12-09 11:10 UTC;149;(pas de statut sur Ticketmaster);Inconnu;5;0;0 sur 5;35;69;35.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-678807-202705082000;1;2026-12-09 11:10 UTC;150;(pas de statut sur Ticketmaster);Inconnu;5;0;0 sur 5;55;145;55.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-663862-202705091800;1;2026-12-09 11:10 UTC;151;(pas de statut sur Ticketmaster);Inconnu;5;0;0 sur 5;35;89;85.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;prix « Dès » = tarif réduit, exclu du prix en vente
+DOM-652121-202705202000;1;2026-12-09 11:10 UTC;162;(pas de statut sur Ticketmaster);Inconnu;5;1;1 sur 5;45;99;79.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;prix « Dès » = tarif réduit, exclu du prix en vente
+DOM-674246-202705212000;1;2026-12-09 11:10 UTC;163;(pas de statut sur Ticketmaster);Inconnu;4;0;0 sur 4;49;80;59.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;prix « Dès » = tarif réduit, exclu du prix en vente
+DOM-648176-202706122000;1;2026-12-09 11:10 UTC;185;(pas de statut sur Ticketmaster);Inconnu;3;0;0 sur 3;49;69;49.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-624343-202706131800;1;2026-12-09 11:10 UTC;186;(pas de statut sur Ticketmaster);Inconnu;5;0;0 sur 5;25;100;25.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-674627-202706192000;1;2026-12-09 11:10 UTC;192;(pas de statut sur Ticketmaster);Inconnu;4;0;0 sur 4;38;61;38.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-652808-202709242000;1;2026-12-09 11:10 UTC;289;(pas de statut sur Ticketmaster);Inconnu;6;0;0 sur 6;30;70;30.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-668123-202709251430;1;2026-12-09 11:11 UTC;290;(pas de statut sur Ticketmaster);Inconnu;3;0;0 sur 3;46;66;46.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-680772-202710012030;1;2026-12-09 11:11 UTC;296;(pas de statut sur Ticketmaster);Inconnu;4;1;1 sur 4;34;105;;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;prix « Dès » = tarif réduit, exclu du prix en vente
+DOM-673235-202710092030;1;2026-12-09 11:11 UTC;304;(pas de statut sur Ticketmaster);Inconnu;4;0;0 sur 4;44;99;;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;prix « Dès » = tarif réduit, exclu du prix en vente
+DOM-675107-202710311500;1;2026-12-09 11:11 UTC;326;(pas de statut sur Ticketmaster);Inconnu;5;0;0 sur 5;29;115;29.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-681571-202802122000;1;2026-12-09 11:11 UTC;430;(pas de statut sur Ticketmaster);Inconnu;4;0;0 sur 4;29;69;29.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-679377-202802192000;1;2026-12-09 11:11 UTC;437;(pas de statut sur Ticketmaster);Inconnu;4;0;0 sur 4;30;87;30.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-668117-202802262030;1;2026-12-09 11:11 UTC;444;(pas de statut sur Ticketmaster);Inconnu;3;0;0 sur 3;54;79;54.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;
+DOM-679620-202803042000;1;2026-12-09 11:11 UTC;451;(pas de statut sur Ticketmaster);Inconnu;4;0;0 sur 4;45;95;;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;prix « Dès » = tarif réduit, exclu du prix en vente
+DOM-680538-202803252000;1;2026-12-09 11:11 UTC;472;(pas de statut sur Ticketmaster);Inconnu;3;0;0 sur 3;45;69;69.0;;;Agent IA (Claude) sur Ticketmaster, à vérifier;équipe Dôme;prix « Dès » = tarif réduit, exclu du prix en vente
